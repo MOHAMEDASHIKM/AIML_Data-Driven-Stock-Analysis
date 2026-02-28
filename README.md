@@ -99,7 +99,7 @@ pip install pandas numpy matplotlib seaborn streamlit sqlalchemy pymysql pyyaml
 
 🥇 Step 1 — Convert YAML to CSV
 
-python src/etl_yaml_to_csv.py
+→ python src/etl_yaml_to_csv.py
 
 
 Creates:
@@ -108,7 +108,7 @@ data/interim/prices_all.csv
 
 🥈 Step 2 — Build Master Data
 
-python src/build_master_prices.py
+→ python src/build_master_prices.py
 
 Creates:
 
@@ -118,7 +118,7 @@ data/interim/symbols_master.csv
 
 🥉 Step 3 — Compute All Metrics
 
-python src/compute_metrics.py
+→ python src/compute_metrics.py
 
 Creates:
 
@@ -132,7 +132,7 @@ data/processed/metrics_per_symbol.csv
 
 🏁 Step 4 — Run Streamlit Dashboard
 
-streamlit run app/streamlits_app.py
+→ streamlit run app/streamlits_app.py
 
 Then open:
 
