@@ -98,28 +98,40 @@ pip install pandas numpy matplotlib seaborn streamlit sqlalchemy pymysql pyyaml
 ⚠ Run in this exact order.
 
 🥇 Step 1 — Convert YAML to CSV
+
 python src/etl_yaml_to_csv.py
+
 
 Creates:
 
 data/interim/prices_all.csv
+
 🥈 Step 2 — Build Master Data
+
 python src/build_master_prices.py
 
 Creates:
 
 data/interim/prices_master.csv
+
 data/interim/symbols_master.csv
+
 🥉 Step 3 — Compute All Metrics
+
 python src/compute_metrics.py
 
 Creates:
 
 data/processed/top10_gainers.csv
+
 data/processed/top10_losers.csv
+
 data/processed/metrics_per_symbol.csv
+
 ...
+
 🏁 Step 4 — Run Streamlit Dashboard
+
 streamlit run app/streamlits_app.py
 
 Then open:
